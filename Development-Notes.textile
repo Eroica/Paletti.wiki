@@ -79,7 +79,7 @@ Using grayscale anti-aliasing (right) instead of the default (sub-pixel anti-ali
 
 When Windows 10 started embracing modern UWP applications, grayscale anti-aliasing started being used more thorough in Windows.
 
-!008-gray-anti-aliasing.png!
+[[/images/development/008-gray-anti-aliasing.png]]
 
 ***
 
@@ -89,7 +89,7 @@ h2. Paletti icon, 2021-09-29
 
 Top right: Windows 11 Start menu, bottom right: Taskbar.
 
-!009-paletti-icon.png!
+[[/images/development/009-paletti-icon.png]]
 
 ***
 
@@ -97,7 +97,7 @@ h2. Window Drop Shadow, 2021-12-25
 
 When a window is unfocused, its drop shadow should become a little bit smaller. You can do this by watching @Stage.focusedProperty@.
 
-!010-dropshadow.png!
+[[/images/development/010-dropshadow.png]]
 
 ***
 
