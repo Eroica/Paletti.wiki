@@ -9,7 +9,7 @@ h2. Paletti 1.0/1.1
 
 Initial JavaFX WebView version with and without icon.
 
-!/images/development/001-webview.png!
+[[/images/development/001-webview.png]]
 
 ***
 
@@ -21,7 +21,7 @@ h2. Paletti 2.0.1 (non-release build), 2021-06-17
 
 Complete rewrite using client-side decoration with a self-written header bar (loosely based on GTK's HeaderBar), with an additional Always-on-top button.
 
-!/images/development/002-csd.png!
+[[/images/development/002-csd.png]]
 
 ***
 
@@ -33,7 +33,7 @@ A look at Windows 10/11's inconsistent tooltips.
 * Middle: Windows Terminal which I think uses a WinUI XAML component, so in a way it also resembles CSD.
 * Bottom: Paletti's tooltips, at that time based on Windows 10's light theme.
 
-!/images/development/003-tooltips.png!
+[[/images/development/003-tooltips.png]]
 
 ***
 
@@ -41,7 +41,7 @@ h2. Paletti 2021.07 (non-release build), 2021-07-25
 
 Windows 11 was coming nearer, and I styled the widgets (CheckBox, Slider) according to its new WinUI 3 theme.
 
-!/images/development/004-winui3.png!
+[[/images/development/004-winui3.png]]
 
 ***
 
@@ -49,7 +49,7 @@ h2. JavaFX Default Window Frame
 
 Here is how Paletti would look without using @StageStyle.TRANSPARENT@ (which removes the default window frame). You can see how the shadow is actually part of the window content, and Paletti's "real" window is inset from the system window.
 
-!/images/development/005-system-frame.png!
+[[/images/development/005-system-frame.png]]
 
 ***
 
@@ -59,7 +59,7 @@ Paletti changes the Maximize icon into a Restore icon when its window is maximiz
 
 Since Paletti's window controls are just JavaFX buttons, you could also @Alt+Tab@ into them (see the focus area) which is different from Windows' usual controls.
 
-!/images/development/006-maximize.png!
+[[/images/development/006-maximize.png]]
 
 ***
 
@@ -69,7 +69,7 @@ Committing the sin of non-discovery, I can imagine no one knows that you can rig
 
 You can read more here why noise is interesting: "1px is not enough":https://bjango.com/articles/1pxisnotenough/
 
-!/images/development/007-noise.png!
+[[/images/development/007-noise.png]]
 
 ***
 
@@ -105,7 +105,7 @@ h2. Paletti 2021.12 (non-release build), 2021-12-25
 
 In my original Windows 10/11 style, I omitted a 1px border around the frame. However, in Windows 11 this border became a little bit more obvious because of the new Mica effect.
 
-!/images/development/011-border.png!
+[[/images/development/011-border.png]]
 
 ***
 
@@ -115,4 +115,4 @@ h2. Paletti 2021.12 (non-release build), 2021-12-28
 * Native window theme, acryl effect
 * Custom non-client area
 
-!/images/development/012-windows-11.png!
+[[/images/development/012-windows-11.png]]
