@@ -1,3 +1,5 @@
 Welcome to the Paletti wiki!
 
-"Shortcuts":Shortcuts
+For a list of available shortcuts, look here: "Shortcuts":Shortcuts.
+
+If you want to see how Paletti evolved throughout the time, I'm keeping some "Development Notes":Development-Notes.
