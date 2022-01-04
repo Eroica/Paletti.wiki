@@ -1,0 +1,41 @@
+.Shortcuts
+|===
+|Action |JavaFX |GTK |Android
+
+|Open an image
+|`Ctrl+O`
+|`Ctrl+O`
+|
+
+|Export current image
+|`Ctrl+S`
+|`Ctrl+S`
+|
+
+|Copy current image into clipboard
+|`Ctrl+C`
+|
+|
+
+|Export current color palette
+|`Ctrl+E`
+|
+|
+
+|Increase/decrease color palette size
+|Mouse wheel up/down +
+Keyboard `Up`/`Down`
+|Keyboard `Up`/`Down`
+|
+
+|Toggle between black/white and colored segmentation
+|`x`
+|`x`
+|
+
+|Open Shortcuts window
+|—
+|`Ctrl+?` +
+`Ctrl+F1`
+|
+|===
