@@ -103,7 +103,7 @@ When a window is unfocused, its drop shadow should become a little bit smaller. 
 
 h2. Paletti 2021.12 (non-release build), 2021-12-25
 
-In my original Windows 10/11 style, I omitted a 1px border around the frame. However, in Windows 11 this border became a little bit more obvious because of the new Mica effect.
+In my original Windows 10/11 style, I omitted a 1px border around the frame. However, in Windows 11 this border became a little bit more obvious because of the new "Mica" (transparency) effect.
 
 [[/images/development/011-border.png]]
 
@@ -111,7 +111,7 @@ In my original Windows 10/11 style, I omitted a 1px border around the frame. How
 
 h2. Paletti 2021.12 (WIP version), 2021-12-28
 
-I found a way to get Windows 11's native "Mica" (transparency) effect when using the default window frame in JavaFX. This would obsolete my custom @HeaderBar@, but it is better in the long run if I want to integrate more deeply into Windows 11. For example, users might expect to see Windows 11's Grouping feature when hovering over the Maximize button.
+I found a way to get Windows 11's native Mica effect when using the default window frame in JavaFX. This would obsolete my custom @HeaderBar@, but it is better in the long run if I want to integrate more deeply into Windows 11. For example, users might expect to see Windows 11's Grouping feature when hovering over the Maximize button.
 
 Moving the widgets into the non-client area (i.e. on the same level as the window controls) makes for a very sleek chrome, although I'm still debating this UI change.
 
