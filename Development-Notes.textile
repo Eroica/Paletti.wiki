@@ -1,9 +1,3 @@
----
-title: Visual Development
----
-
-h1. Visual Development
-
 I'm not good at writing blog posts because I easily get lost when writing. This is my attempt of documenting Paletti's development in a visual way: I'm taking before/after screenshots of some commits, and added a small note when necessary of what I worked on.
 
 ***
