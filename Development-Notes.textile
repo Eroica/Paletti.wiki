@@ -109,10 +109,8 @@ In my original Windows 10/11 style, I omitted a 1px border around the frame. How
 
 ***
 
-h2. Paletti 2021.12 (non-release build), 2021-12-28
+h2. Paletti 2021.12 (WIP version), 2021-12-28
 
-* Self-written Windows 11 theme on the left
-* Native window theme, acryl effect
-* Custom non-client area
+I found a way to get Windows 11's native "Mica" (transparency) effect when using the default window frame in JavaFX. Moving the widgets into the non-client area (i.e. on the same level as the window controls) makes for a very sleek chrome, although I'm still debating this UI change.
 
 [[/images/development/012-windows-11.png]]
