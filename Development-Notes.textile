@@ -1,0 +1,124 @@
+---
+title: Visual Development
+---
+
+h1. Visual Development
+
+I'm not good at writing blog posts because I easily get lost when writing. This is my attempt of documenting Paletti's development in a visual way: I'm taking before/after screenshots of some commits, and added a small note when necessary of what I worked on.
+
+***
+
+h2. Paletti 1.0/1.1
+
+* Paletti 1.0 (release build), 2020-02-08
+* Paletti 1.1 (non-release build), 2020-04-30
+
+Initial JavaFX WebView version with and without icon.
+
+!/images/development/001-webview.png!
+
+***
+
+(Some screenshots unavailable due to vile build errors.)
+
+***
+
+h2. Paletti 2.0.1 (non-release build), 2021-06-17
+
+Complete rewrite using client-side decoration with a self-written header bar (loosely based on GTK's HeaderBar), with an additional Always-on-top button.
+
+!/images/development/002-csd.png!
+
+***
+
+h2. Custom tooltips
+
+A look at Windows 10/11's inconsistent tooltips.
+
+* Top: Explorer, using the default Win32 frame which comes with very "old-school" tooltips.
+* Middle: Windows Terminal which I think uses a WinUI XAML component, so in a way it also resembles CSD.
+* Bottom: Paletti's tooltips, at that time based on Windows 10's light theme.
+
+!/images/development/003-tooltips.png!
+
+***
+
+h2. Paletti 2021.07 (non-release build), 2021-07-25
+
+Windows 11 was coming nearer, and I styled the widgets (CheckBox, Slider) according to its new WinUI 3 theme.
+
+!/images/development/004-winui3.png!
+
+***
+
+h2. JavaFX Default Window Frame
+
+Here is how Paletti would look without using @StageStyle.TRANSPARENT@ (which removes the default window frame). You can see how the shadow is actually part of the window content, and Paletti's "real" window is inset from the system window.
+
+!/images/development/005-system-frame.png!
+
+***
+
+h2. Window Controls
+
+Paletti changes the Maximize icon into a Restore icon when its window is maximized (below). However, you can see a small visual bug that the window border is still rounded.
+
+Since Paletti's window controls are just JavaFX buttons, you could also @Alt+Tab@ into them (see the focus area) which is different from Windows' usual controls.
+
+!/images/development/006-maximize.png!
+
+***
+
+h2. Paletti 2021.07 (non-release build), 2021-07-28
+
+Committing the sin of non-discovery, I can imagine no one knows that you can right-click Paletti's image to get a zoom option. With Windows 11, I was delighted that Microsoft added very subtle noise to its widgets, so I did the same with my @ContextMenu@ style. It just uses a small @noise.png@ (bottom right).
+
+You can read more here why noise is interesting: "1px is not enough":https://bjango.com/articles/1pxisnotenough/
+
+!/images/development/007-noise.png!
+
+***
+
+h2. Paletti 2021.07 (non-release), 2021-07-28
+
+Using grayscale anti-aliasing (right) instead of the default (sub-pixel anti-aliasing, left).
+
+When Windows 10 started embracing modern UWP applications, grayscale anti-aliasing started being used more thorough in Windows.
+
+!008-gray-anti-aliasing.png!
+
+***
+
+h2. Paletti icon, 2021-09-29
+
+256x256 version (up to 1024x1024) was rendered in Blender. According to JavaFX' documentation, one should supply an @.ico@ with different resolutions and JavaFX picks the best, but it doesn't seem to do so.
+
+Top right: Windows 11 Start menu, bottom right: Taskbar.
+
+!009-paletti-icon.png!
+
+***
+
+h2. Window Drop Shadow, 2021-12-25
+
+When a window is unfocused, its drop shadow should become a little bit smaller. You can do this by watching @Stage.focusedProperty@.
+
+!010-dropshadow.png!
+
+***
+
+h2. Paletti 2021.12 (non-release build), 2021-12-25
+
+In my original Windows 10/11 style, I omitted a 1px border around the frame. However, in Windows 11 this border became a little bit more obvious because of the new Mica effect.
+
+!/images/development/011-border.png!
+
+***
+
+h2. Paletti 2021.12 (non-release build), 2021-12-28
+
+* Self-written Windows 11 theme on the left
+* Native window theme, acryl effect
+* Custom non-client area
+
+!/images/development/012-windows-11.png!
