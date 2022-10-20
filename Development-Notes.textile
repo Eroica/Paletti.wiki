@@ -116,3 +116,10 @@ I found a way to get Windows 11's native Mica effect when using the default wind
 Moving the widgets into the non-client area (i.e. on the same level as the window controls) makes for a very sleek chrome, although I'm still debating this UI change.
 
 [[/images/development/012-windows-11.png]]
+
+h2. Paletti 2022.05, 2022-05-01
+
+* Full Windows 11 window area
+* Mica effect in the droparea
+
+[[/images/development/013-v2022.05.png]]
