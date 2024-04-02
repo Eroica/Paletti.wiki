@@ -33,6 +33,11 @@ Keyboard `Up`/`Down`
 |`x`
 |
 
+|Enable/Disable dithering
+|`y`
+|
+|
+
 |Open Shortcuts window
 |—
 |`Ctrl+?` +
